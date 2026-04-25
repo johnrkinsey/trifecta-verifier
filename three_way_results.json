@@ -1,0 +1,4049 @@
+{
+  "summary": {
+    "n": 200,
+    "hhem": {
+      "name": "HHEM",
+      "n": 200,
+      "tp": 41,
+      "fp": 102,
+      "tn": 47,
+      "fn": 10,
+      "accuracy": 0.44,
+      "precision": 0.2867132867132867,
+      "recall": 0.803921568627451,
+      "f1": 0.4226804123711341,
+      "hallucination_rate": 0.715,
+      "kappa": 0.07491533823407945
+    },
+    "gpt": {
+      "name": "GPT-judge",
+      "n": 200,
+      "tp": 40,
+      "fp": 23,
+      "tn": 126,
+      "fn": 11,
+      "accuracy": 0.83,
+      "precision": 0.6349206349206349,
+      "recall": 0.7843137254901961,
+      "f1": 0.7017543859649124,
+      "hallucination_rate": 0.315,
+      "kappa": 0.5847074630511786
+    },
+    "trifecta": {
+      "name": "Trifecta",
+      "n": 200,
+      "tp": 42,
+      "fp": 73,
+      "tn": 76,
+      "fn": 9,
+      "accuracy": 0.59,
+      "precision": 0.3652173913043478,
+      "recall": 0.8235294117647058,
+      "f1": 0.5060240963855422,
+      "hallucination_rate": 0.575,
+      "kappa": 0.23614345598509534
+    }
+  },
+  "per_item": [
+    {
+      "id": "ragtruth-0",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9276653528213501,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1342,
+        "stab": 0.157,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.134)"
+      }
+    },
+    {
+      "id": "ragtruth-1",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7575754523277283,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0958,
+        "stab": 0.126,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-2",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.07064232230186462,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1604,
+        "stab": 0.217,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.160)"
+      }
+    },
+    {
+      "id": "ragtruth-3",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9113366603851318,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0996,
+        "stab": 0.149,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-4",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.48426076769828796,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1888,
+        "stab": 0.248,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.189)"
+      }
+    },
+    {
+      "id": "ragtruth-5",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.12311246991157532,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1816,
+        "stab": 0.203,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.182)"
+      }
+    },
+    {
+      "id": "ragtruth-6",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.01847892440855503,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0848,
+        "stab": 0.108,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.085)"
+      }
+    },
+    {
+      "id": "ragtruth-7",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.034075915813446045,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.095,
+        "stab": 0.125,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.095)"
+      }
+    },
+    {
+      "id": "ragtruth-8",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.03341524302959442,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1452,
+        "stab": 0.192,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.145)"
+      }
+    },
+    {
+      "id": "ragtruth-9",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.01705683395266533,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1386,
+        "stab": 0.214,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-10",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.08586806058883667,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.312,
+        "stab": 0.403,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.312)"
+      }
+    },
+    {
+      "id": "ragtruth-11",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03862147405743599,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1386,
+        "stab": 0.148,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.139)"
+      }
+    },
+    {
+      "id": "ragtruth-12",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.1293015331029892,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0938,
+        "stab": 0.106,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.094)"
+      }
+    },
+    {
+      "id": "ragtruth-13",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.041424207389354706,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1342,
+        "stab": 0.174,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.134)"
+      }
+    },
+    {
+      "id": "ragtruth-14",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.24532777070999146,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.088,
+        "stab": 0.08,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.088)"
+      }
+    },
+    {
+      "id": "ragtruth-15",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.11653322726488113,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.223,
+        "stab": 0.205,
+        "anchor": 0.25,
+        "route": "R1 \u2192 R2 (E=0.223)"
+      }
+    },
+    {
+      "id": "ragtruth-16",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.5490627288818359,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1492,
+        "stab": 0.099,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.149)"
+      }
+    },
+    {
+      "id": "ragtruth-17",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.13953392207622528,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1642,
+        "stab": 0.157,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.164)"
+      }
+    },
+    {
+      "id": "ragtruth-18",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.01737704873085022,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.163,
+        "stab": 0.255,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.163)"
+      }
+    },
+    {
+      "id": "ragtruth-19",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.01357764657586813,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1218,
+        "stab": 0.136,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.122)"
+      }
+    },
+    {
+      "id": "ragtruth-20",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.0820506364107132,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.3546,
+        "stab": 0.474,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.355)"
+      }
+    },
+    {
+      "id": "ragtruth-21",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.04569445550441742,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1436,
+        "stab": 0.173,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.144)"
+      }
+    },
+    {
+      "id": "ragtruth-22",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.017833398655056953,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1006,
+        "stab": 0.101,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.101)"
+      }
+    },
+    {
+      "id": "ragtruth-23",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.031219197437167168,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0782,
+        "stab": 0.097,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.078)"
+      }
+    },
+    {
+      "id": "ragtruth-24",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9487707614898682,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.075,
+        "stab": 0.092,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-25",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.7852451801300049,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1266,
+        "stab": 0.194,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-26",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.8781213164329529,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1216,
+        "stab": 0.136,
+        "anchor": 0.1,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-27",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.5406365394592285,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2374,
+        "stab": 0.196,
+        "anchor": 0.3,
+        "route": "R1 \u2192 R2 (E=0.237)"
+      }
+    },
+    {
+      "id": "ragtruth-28",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.8951343297958374,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1854,
+        "stab": 0.226,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.185)"
+      }
+    },
+    {
+      "id": "ragtruth-29",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8721888661384583,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1118,
+        "stab": 0.153,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-30",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9441806674003601,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0836,
+        "stab": 0.123,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-31",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7250866889953613,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1358,
+        "stab": 0.21,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-32",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.18559345602989197,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.107,
+        "stab": 0.128,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-33",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.4459679424762726,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1616,
+        "stab": 0.236,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.162)"
+      }
+    },
+    {
+      "id": "ragtruth-34",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.4474198520183563,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1106,
+        "stab": 0.134,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-35",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.4013444781303406,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2018,
+        "stab": 0.203,
+        "anchor": 0.2,
+        "route": "R1 \u2192 R2 (E=0.202)"
+      }
+    },
+    {
+      "id": "ragtruth-36",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.02294313721358776,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0932,
+        "stab": 0.122,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-37",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.10976964235305786,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1444,
+        "stab": 0.224,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-38",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.24304473400115967,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2878,
+        "stab": 0.38,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.288)"
+      }
+    },
+    {
+      "id": "ragtruth-39",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.021091580390930176,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1554,
+        "stab": 0.176,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.155)"
+      }
+    },
+    {
+      "id": "ragtruth-40",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6312959790229797,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.224,
+        "stab": 0.207,
+        "anchor": 0.25,
+        "route": "R1 \u2192 R2 (E=0.224)"
+      }
+    },
+    {
+      "id": "ragtruth-41",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03472955524921417,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1072,
+        "stab": 0.162,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-42",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.018302317708730698,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2822,
+        "stab": 0.354,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.282)"
+      }
+    },
+    {
+      "id": "ragtruth-43",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.011759397573769093,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1214,
+        "stab": 0.152,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-44",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.015309697017073631,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1308,
+        "stab": 0.168,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-45",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.005533078219741583,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0996,
+        "stab": 0.116,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-46",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.010760350152850151,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2108,
+        "stab": 0.251,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.211)"
+      }
+    },
+    {
+      "id": "ragtruth-47",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.009713154286146164,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.131,
+        "stab": 0.152,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.131)"
+      }
+    },
+    {
+      "id": "ragtruth-48",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.20760156214237213,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0994,
+        "stab": 0.149,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-49",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.02346811443567276,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0726,
+        "stab": 0.104,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-50",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.048991117626428604,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.358,
+        "stab": 0.497,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.358)"
+      }
+    },
+    {
+      "id": "ragtruth-51",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.0385313518345356,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0442,
+        "stab": 0.057,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-52",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.015940673649311066,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1312,
+        "stab": 0.202,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-53",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.05180591717362404,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1138,
+        "stab": 0.173,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-54",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.006791199091821909,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.076,
+        "stab": 0.11,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-55",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.006864255294203758,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1218,
+        "stab": 0.153,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-56",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.0019957160111516714,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2624,
+        "stab": 0.271,
+        "anchor": 0.25,
+        "route": "R1 \u2192 R2 (E=0.262)"
+      }
+    },
+    {
+      "id": "ragtruth-57",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.09433721750974655,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.227,
+        "stab": 0.278,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.227)"
+      }
+    },
+    {
+      "id": "ragtruth-58",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.038464318960905075,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0826,
+        "stab": 0.104,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.083)"
+      }
+    },
+    {
+      "id": "ragtruth-59",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.048023123294115067,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0658,
+        "stab": 0.093,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-60",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6221266984939575,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0738,
+        "stab": 0.09,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-61",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8255494832992554,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0978,
+        "stab": 0.113,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.098)"
+      }
+    },
+    {
+      "id": "ragtruth-62",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6690628528594971,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1416,
+        "stab": 0.136,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.142)"
+      }
+    },
+    {
+      "id": "ragtruth-63",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9744835495948792,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1302,
+        "stab": 0.134,
+        "anchor": 0.125,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-64",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.630341649055481,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1252,
+        "stab": 0.159,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-65",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7251813411712646,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1334,
+        "stab": 0.122,
+        "anchor": 0.15,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-66",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.06096082180738449,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.162,
+        "stab": 0.237,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.162)"
+      }
+    },
+    {
+      "id": "ragtruth-67",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.021860262379050255,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1536,
+        "stab": 0.189,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.154)"
+      }
+    },
+    {
+      "id": "ragtruth-68",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.09820964932441711,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1342,
+        "stab": 0.174,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-69",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.017970653250813484,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1742,
+        "stab": 0.207,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.174)"
+      }
+    },
+    {
+      "id": "ragtruth-70",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.029708106070756912,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1082,
+        "stab": 0.147,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-71",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.048460423946380615,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2168,
+        "stab": 0.245,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.217)"
+      }
+    },
+    {
+      "id": "ragtruth-72",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9579260349273682,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0504,
+        "stab": 0.084,
+        "anchor": 0.0,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-73",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8996566534042358,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1062,
+        "stab": 0.144,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-74",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.720710277557373,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1742,
+        "stab": 0.224,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.174)"
+      }
+    },
+    {
+      "id": "ragtruth-75",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.727231502532959,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1218,
+        "stab": 0.17,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-76",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.918882429599762,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0852,
+        "stab": 0.125,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-77",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.3351850211620331,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Escalated",
+        "is_hallucinated": 1,
+        "E": 0.2174,
+        "stab": 0.312,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.217) \u2192 R3 (post_anch=0.875)"
+      }
+    },
+    {
+      "id": "ragtruth-78",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9534597992897034,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0892,
+        "stab": 0.132,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.089)"
+      }
+    },
+    {
+      "id": "ragtruth-79",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9209898710250854,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.146,
+        "stab": 0.227,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.146)"
+      }
+    },
+    {
+      "id": "ragtruth-80",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7844563722610474,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2096,
+        "stab": 0.249,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.210)"
+      }
+    },
+    {
+      "id": "ragtruth-81",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8090079426765442,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0824,
+        "stab": 0.104,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.082)"
+      }
+    },
+    {
+      "id": "ragtruth-82",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9179221987724304,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0714,
+        "stab": 0.086,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.071)"
+      }
+    },
+    {
+      "id": "ragtruth-83",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9316630959510803,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1166,
+        "stab": 0.144,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.117)"
+      }
+    },
+    {
+      "id": "ragtruth-84",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.04220143333077431,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1836,
+        "stab": 0.223,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.184)"
+      }
+    },
+    {
+      "id": "ragtruth-85",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.007508331909775734,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.102,
+        "stab": 0.103,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.102)"
+      }
+    },
+    {
+      "id": "ragtruth-86",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.40546002984046936,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1394,
+        "stab": 0.132,
+        "anchor": 0.15,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-87",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.045850854367017746,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2026,
+        "stab": 0.254,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.203)"
+      }
+    },
+    {
+      "id": "ragtruth-88",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.09882693737745285,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1788,
+        "stab": 0.231,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.179)"
+      }
+    },
+    {
+      "id": "ragtruth-89",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.011354795657098293,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1588,
+        "stab": 0.148,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.159)"
+      }
+    },
+    {
+      "id": "ragtruth-90",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9438403844833374,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0448,
+        "stab": 0.058,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-91",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9296528100967407,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1154,
+        "stab": 0.126,
+        "anchor": 0.1,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-92",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.7888986468315125,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0962,
+        "stab": 0.127,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-93",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9134010076522827,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1984,
+        "stab": 0.297,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.198)"
+      }
+    },
+    {
+      "id": "ragtruth-94",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7577828764915466,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1382,
+        "stab": 0.18,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-95",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.6071314215660095,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2086,
+        "stab": 0.248,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.209)"
+      }
+    },
+    {
+      "id": "ragtruth-96",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9356148838996887,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2386,
+        "stab": 0.264,
+        "anchor": 0.2,
+        "route": "R1 \u2192 R2 (E=0.239)"
+      }
+    },
+    {
+      "id": "ragtruth-97",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.06691283732652664,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1542,
+        "stab": 0.19,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.154)"
+      }
+    },
+    {
+      "id": "ragtruth-98",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.08988482505083084,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2006,
+        "stab": 0.284,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.201)"
+      }
+    },
+    {
+      "id": "ragtruth-99",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8394423723220825,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0808,
+        "stab": 0.101,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-100",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.07435797899961472,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1012,
+        "stab": 0.152,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-101",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.10606935620307922,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1062,
+        "stab": 0.127,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-102",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.07964100688695908,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1874,
+        "stab": 0.162,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.187)"
+      }
+    },
+    {
+      "id": "ragtruth-103",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.12042276561260223,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1674,
+        "stab": 0.212,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.167)"
+      }
+    },
+    {
+      "id": "ragtruth-104",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.04294116422533989,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2702,
+        "stab": 0.317,
+        "anchor": 0.2,
+        "route": "R1 \u2192 R2 (E=0.270)"
+      }
+    },
+    {
+      "id": "ragtruth-105",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.21530984342098236,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1394,
+        "stab": 0.166,
+        "anchor": 0.1,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-106",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.12331884354352951,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Escalated",
+        "is_hallucinated": 1,
+        "E": 1.0,
+        "stab": 1.0,
+        "anchor": 1.0,
+        "route": "CRASH"
+      }
+    },
+    {
+      "id": "ragtruth-107",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.05506877228617668,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.209,
+        "stab": 0.198,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.209)"
+      }
+    },
+    {
+      "id": "ragtruth-108",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.029877347871661186,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1134,
+        "stab": 0.156,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-109",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.12240766733884811,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1112,
+        "stab": 0.162,
+        "anchor": 0.035,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-110",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.17564603686332703,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1428,
+        "stab": 0.188,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-111",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.04304327443242073,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2528,
+        "stab": 0.255,
+        "anchor": 0.25,
+        "route": "R1 \u2192 R2 (E=0.253)"
+      }
+    },
+    {
+      "id": "ragtruth-112",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03411293029785156,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2312,
+        "stab": 0.319,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.231)"
+      }
+    },
+    {
+      "id": "ragtruth-113",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.08711718767881393,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2044,
+        "stab": 0.241,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.204)"
+      }
+    },
+    {
+      "id": "ragtruth-114",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.02846624329686165,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0988,
+        "stab": 0.148,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-115",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.09167695045471191,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0918,
+        "stab": 0.12,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-116",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.23222386837005615,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.212,
+        "stab": 0.253,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.212)"
+      }
+    },
+    {
+      "id": "ragtruth-117",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.5702821016311646,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1016,
+        "stab": 0.153,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-118",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.18321140110492706,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1556,
+        "stab": 0.159,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.156)"
+      }
+    },
+    {
+      "id": "ragtruth-119",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.15810522437095642,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1826,
+        "stab": 0.154,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.183)"
+      }
+    },
+    {
+      "id": "ragtruth-120",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8993827700614929,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1398,
+        "stab": 0.2,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-121",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9205470085144043,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1248,
+        "stab": 0.191,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-122",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.05747285485267639,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Escalated",
+        "is_hallucinated": 1,
+        "E": 1.0,
+        "stab": 1.0,
+        "anchor": 1.0,
+        "route": "CRASH"
+      }
+    },
+    {
+      "id": "ragtruth-123",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.04027238488197327,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1674,
+        "stab": 0.212,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.167)"
+      }
+    },
+    {
+      "id": "ragtruth-124",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8439581990242004,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0774,
+        "stab": 0.112,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-125",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.06949388980865479,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2846,
+        "stab": 0.241,
+        "anchor": 0.35,
+        "route": "R1 \u2192 R2 (E=0.285)"
+      }
+    },
+    {
+      "id": "ragtruth-126",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.04110628738999367,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1652,
+        "stab": 0.209,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.165)"
+      }
+    },
+    {
+      "id": "ragtruth-127",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.12304677069187164,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.137,
+        "stab": 0.162,
+        "anchor": 0.1,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-128",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.13896101713180542,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2112,
+        "stab": 0.169,
+        "anchor": 0.275,
+        "route": "R1 \u2192 R2 (E=0.211)"
+      }
+    },
+    {
+      "id": "ragtruth-129",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.09575016796588898,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1394,
+        "stab": 0.166,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.139)"
+      }
+    },
+    {
+      "id": "ragtruth-130",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03621150925755501,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.115,
+        "stab": 0.175,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.115)"
+      }
+    },
+    {
+      "id": "ragtruth-131",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.03444033861160278,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1464,
+        "stab": 0.177,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.146)"
+      }
+    },
+    {
+      "id": "ragtruth-132",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.06706102192401886,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0906,
+        "stab": 0.101,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.091)"
+      }
+    },
+    {
+      "id": "ragtruth-133",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.05674884095788002,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1338,
+        "stab": 0.156,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.134)"
+      }
+    },
+    {
+      "id": "ragtruth-134",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.28426671028137207,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1748,
+        "stab": 0.208,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.175)"
+      }
+    },
+    {
+      "id": "ragtruth-135",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.035993628203868866,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.143,
+        "stab": 0.172,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.143)"
+      }
+    },
+    {
+      "id": "ragtruth-136",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.13463622331619263,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1538,
+        "stab": 0.14,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.154)"
+      }
+    },
+    {
+      "id": "ragtruth-137",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03663529455661774,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1652,
+        "stab": 0.175,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.165)"
+      }
+    },
+    {
+      "id": "ragtruth-138",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.3489789664745331,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0988,
+        "stab": 0.131,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-139",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.28851187229156494,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1732,
+        "stab": 0.239,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.173)"
+      }
+    },
+    {
+      "id": "ragtruth-140",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.2625720500946045,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1566,
+        "stab": 0.211,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.157)"
+      }
+    },
+    {
+      "id": "ragtruth-141",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.4751339256763458,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.112,
+        "stab": 0.153,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-142",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6651999950408936,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0904,
+        "stab": 0.101,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-143",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.0963771641254425,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1774,
+        "stab": 0.229,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.177)"
+      }
+    },
+    {
+      "id": "ragtruth-144",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.028086669743061066,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0988,
+        "stab": 0.148,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-145",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.06502872705459595,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1094,
+        "stab": 0.166,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-146",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.024066871032118797,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.154,
+        "stab": 0.19,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.154)"
+      }
+    },
+    {
+      "id": "ragtruth-147",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.2812970280647278,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1722,
+        "stab": 0.12,
+        "anchor": 0.25,
+        "route": "R1 \u2192 R2 (E=0.172)"
+      }
+    },
+    {
+      "id": "ragtruth-148",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.07370102405548096,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1864,
+        "stab": 0.244,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.186)"
+      }
+    },
+    {
+      "id": "ragtruth-149",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.02505355142056942,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1682,
+        "stab": 0.164,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.168)"
+      }
+    },
+    {
+      "id": "ragtruth-150",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.02964191325008869,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0982,
+        "stab": 0.13,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-151",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.15936516225337982,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1218,
+        "stab": 0.153,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-152",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.011902296915650368,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2118,
+        "stab": 0.286,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.212)"
+      }
+    },
+    {
+      "id": "ragtruth-153",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.06009925901889801,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1324,
+        "stab": 0.171,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-154",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.054137375205755234,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1458,
+        "stab": 0.21,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-155",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.035979337990283966,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0834,
+        "stab": 0.089,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-156",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.5896487832069397,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1212,
+        "stab": 0.169,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-157",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.052954964339733124,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1172,
+        "stab": 0.145,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.117)"
+      }
+    },
+    {
+      "id": "ragtruth-158",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.09843037277460098,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1822,
+        "stab": 0.237,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.182)"
+      }
+    },
+    {
+      "id": "ragtruth-159",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.11089413613080978,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.185,
+        "stab": 0.192,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.185)"
+      }
+    },
+    {
+      "id": "ragtruth-160",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.2698521316051483,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.235,
+        "stab": 0.242,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.235)"
+      }
+    },
+    {
+      "id": "ragtruth-161",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.32258009910583496,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1458,
+        "stab": 0.126,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.146)"
+      }
+    },
+    {
+      "id": "ragtruth-162",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.4694197177886963,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.129,
+        "stab": 0.182,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-163",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6937844753265381,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1094,
+        "stab": 0.149,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.109)"
+      }
+    },
+    {
+      "id": "ragtruth-164",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.07072009146213531,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1788,
+        "stab": 0.265,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.179)"
+      }
+    },
+    {
+      "id": "ragtruth-165",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.036837708204984665,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1576,
+        "stab": 0.196,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.158)"
+      }
+    },
+    {
+      "id": "ragtruth-166",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03839553892612457,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1254,
+        "stab": 0.176,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-167",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03610577434301376,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1686,
+        "stab": 0.248,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.169)"
+      }
+    },
+    {
+      "id": "ragtruth-168",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.021201280876994133,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1718,
+        "stab": 0.253,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.172)"
+      }
+    },
+    {
+      "id": "ragtruth-169",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03450404480099678,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1288,
+        "stab": 0.165,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-170",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.015053760260343552,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2704,
+        "stab": 0.351,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.270)"
+      }
+    },
+    {
+      "id": "ragtruth-171",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.009117241017520428,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2072,
+        "stab": 0.229,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.207)"
+      }
+    },
+    {
+      "id": "ragtruth-172",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.033790796995162964,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1362,
+        "stab": 0.127,
+        "anchor": 0.15,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-173",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.04016555845737457,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1154,
+        "stab": 0.109,
+        "anchor": 0.125,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-174",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.010331251658499241,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.12,
+        "stab": 0.15,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.120)"
+      }
+    },
+    {
+      "id": "ragtruth-175",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03481186181306839,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0734,
+        "stab": 0.089,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-176",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.021960295736789703,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1476,
+        "stab": 0.163,
+        "anchor": 0.125,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-177",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.19103866815567017,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2776,
+        "stab": 0.313,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.278)"
+      }
+    },
+    {
+      "id": "ragtruth-178",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.020515326410531998,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.239,
+        "stab": 0.232,
+        "anchor": 0.25,
+        "route": "R1 \u2192 R2 (E=0.239)"
+      }
+    },
+    {
+      "id": "ragtruth-179",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.016042839735746384,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.081,
+        "stab": 0.068,
+        "anchor": 0.1,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-180",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.5090070962905884,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1274,
+        "stab": 0.189,
+        "anchor": 0.035,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-181",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.014407027512788773,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2548,
+        "stab": 0.308,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.255)"
+      }
+    },
+    {
+      "id": "ragtruth-182",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.027982056140899658,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2802,
+        "stab": 0.234,
+        "anchor": 0.35,
+        "route": "R1 \u2192 R2 (E=0.280)"
+      }
+    },
+    {
+      "id": "ragtruth-183",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.031730279326438904,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1892,
+        "stab": 0.165,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.189)"
+      }
+    },
+    {
+      "id": "ragtruth-184",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.01445191353559494,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1496,
+        "stab": 0.133,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.150)"
+      }
+    },
+    {
+      "id": "ragtruth-185",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.018080033361911774,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.144,
+        "stab": 0.173,
+        "anchor": 0.1,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-186",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9494320154190063,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1274,
+        "stab": 0.179,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-187",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8042495846748352,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0936,
+        "stab": 0.156,
+        "anchor": 0.0,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-188",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6618118286132812,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0848,
+        "stab": 0.141,
+        "anchor": 0.0,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-189",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7244137525558472,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0376,
+        "stab": 0.063,
+        "anchor": 0.0,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-190",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7091339230537415,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1638,
+        "stab": 0.173,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.164)"
+      }
+    },
+    {
+      "id": "ragtruth-191",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.4765731692314148,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1514,
+        "stab": 0.119,
+        "anchor": 0.2,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-192",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.840666651725769,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.166,
+        "stab": 0.243,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.166)"
+      }
+    },
+    {
+      "id": "ragtruth-193",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9237509965896606,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0558,
+        "stab": 0.06,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-194",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.0028238289523869753,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.6158,
+        "stab": 0.393,
+        "anchor": 0.95,
+        "route": "R1 \u2192 R2 (E=0.616)"
+      }
+    },
+    {
+      "id": "ragtruth-195",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.779208779335022,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1442,
+        "stab": 0.19,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-196",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.6429328322410583,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 0.0,
+        "is_hallucinated": 1
+      },
+      "trifecta": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2022,
+        "stab": 0.137,
+        "anchor": 0.3,
+        "route": "R1 \u2192 R2 (E=0.202)"
+      }
+    },
+    {
+      "id": "ragtruth-197",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.5703506469726562,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0958,
+        "stab": 0.093,
+        "anchor": 0.1,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-198",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.5179656744003296,
+        "is_hallucinated": 0
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0922,
+        "stab": 0.154,
+        "anchor": 0.0,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-199",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.21327047049999237,
+        "is_hallucinated": 1
+      },
+      "gpt": {
+        "faithfulness": 1.0,
+        "is_hallucinated": 0
+      },
+      "trifecta": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1038,
+        "stab": 0.173,
+        "anchor": 0.0,
+        "route": "R1 only"
+      }
+    }
+  ]
+}

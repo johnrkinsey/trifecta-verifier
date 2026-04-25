@@ -1,0 +1,3479 @@
+{
+  "summary": {
+    "ground_vs_hhem": {
+      "name": "ground\u2194HHEM",
+      "n": 200,
+      "tp": 41,
+      "fp": 102,
+      "tn": 47,
+      "fn": 10,
+      "accuracy": 0.44,
+      "precision": 0.2867132867132867,
+      "recall": 0.803921568627451,
+      "f1": 0.4226804123711341,
+      "hallucination_rate": 0.715
+    },
+    "ground_vs_yours": {
+      "name": "ground\u2194yours",
+      "n": 200,
+      "tp": 43,
+      "fp": 74,
+      "tn": 75,
+      "fn": 8,
+      "accuracy": 0.59,
+      "precision": 0.36752136752136755,
+      "recall": 0.8431372549019608,
+      "f1": 0.511904761904762,
+      "hallucination_rate": 0.585
+    },
+    "hhem_vs_yours": {
+      "name": "HHEM\u2194yours",
+      "n": 200,
+      "tp": 95,
+      "fp": 22,
+      "tn": 35,
+      "fn": 48,
+      "accuracy": 0.65,
+      "precision": 0.811965811965812,
+      "recall": 0.6643356643356644,
+      "f1": 0.7307692307692308,
+      "hallucination_rate": 0.585
+    },
+    "kappa_ground_hhem": 0.07491533823407945,
+    "kappa_ground_yours": 0.24305363241945896,
+    "kappa_hhem_yours": 0.2447944762110261,
+    "by_domain": {
+      "summarization": {
+        "n": 200,
+        "yours": {
+          "name": "yours/summarization",
+          "n": 200,
+          "tp": 43,
+          "fp": 74,
+          "tn": 75,
+          "fn": 8,
+          "accuracy": 0.59,
+          "precision": 0.36752136752136755,
+          "recall": 0.8431372549019608,
+          "f1": 0.511904761904762,
+          "hallucination_rate": 0.585
+        },
+        "hhem": {
+          "name": "hhem/summarization",
+          "n": 200,
+          "tp": 41,
+          "fp": 102,
+          "tn": 47,
+          "fn": 10,
+          "accuracy": 0.44,
+          "precision": 0.2867132867132867,
+          "recall": 0.803921568627451,
+          "f1": 0.4226804123711341,
+          "hallucination_rate": 0.715
+        }
+      }
+    }
+  },
+  "per_item": [
+    {
+      "id": "ragtruth-0",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9276653528213501,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1398,
+        "stab": 0.166,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.140)"
+      }
+    },
+    {
+      "id": "ragtruth-1",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7575754523277283,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0936,
+        "stab": 0.123,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-2",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.07064232230186462,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1772,
+        "stab": 0.245,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.177)"
+      }
+    },
+    {
+      "id": "ragtruth-3",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9113366603851318,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.085,
+        "stab": 0.125,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-4",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.48426076769828796,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1686,
+        "stab": 0.198,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.169)"
+      }
+    },
+    {
+      "id": "ragtruth-5",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.12311246991157532,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1958,
+        "stab": 0.243,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.196)"
+      }
+    },
+    {
+      "id": "ragtruth-6",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.01847892440855503,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2086,
+        "stab": 0.331,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.209)"
+      }
+    },
+    {
+      "id": "ragtruth-7",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.034075915813446045,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.143,
+        "stab": 0.205,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.143)"
+      }
+    },
+    {
+      "id": "ragtruth-8",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.03341524302959442,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1076,
+        "stab": 0.129,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.108)"
+      }
+    },
+    {
+      "id": "ragtruth-9",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.01705683395266533,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1642,
+        "stab": 0.257,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.164)"
+      }
+    },
+    {
+      "id": "ragtruth-10",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.08586806058883667,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.3066,
+        "stab": 0.394,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.307)"
+      }
+    },
+    {
+      "id": "ragtruth-11",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03862147405743599,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.159,
+        "stab": 0.198,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.159)"
+      }
+    },
+    {
+      "id": "ragtruth-12",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.1293015331029892,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0858,
+        "stab": 0.11,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.086)"
+      }
+    },
+    {
+      "id": "ragtruth-13",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.041424207389354706,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1578,
+        "stab": 0.163,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.158)"
+      }
+    },
+    {
+      "id": "ragtruth-14",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.24532777070999146,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1004,
+        "stab": 0.101,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.100)"
+      }
+    },
+    {
+      "id": "ragtruth-15",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.11653322726488113,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1694,
+        "stab": 0.116,
+        "anchor": 0.25,
+        "route": "R1 \u2192 R2 (E=0.169)"
+      }
+    },
+    {
+      "id": "ragtruth-16",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.5490627288818359,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.157,
+        "stab": 0.112,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.157)"
+      }
+    },
+    {
+      "id": "ragtruth-17",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.13953392207622528,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1606,
+        "stab": 0.151,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.161)"
+      }
+    },
+    {
+      "id": "ragtruth-18",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.01737704873085022,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0628,
+        "stab": 0.088,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.063)"
+      }
+    },
+    {
+      "id": "ragtruth-19",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.01357764657586813,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1158,
+        "stab": 0.143,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.116)"
+      }
+    },
+    {
+      "id": "ragtruth-20",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.0820506364107132,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.3226,
+        "stab": 0.438,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.323)"
+      }
+    },
+    {
+      "id": "ragtruth-21",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.04569445550441742,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0938,
+        "stab": 0.106,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.094)"
+      }
+    },
+    {
+      "id": "ragtruth-22",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.017833398655056953,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1268,
+        "stab": 0.145,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.127)"
+      }
+    },
+    {
+      "id": "ragtruth-23",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.031219197437167168,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.08,
+        "stab": 0.1,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.080)"
+      }
+    },
+    {
+      "id": "ragtruth-24",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9487707614898682,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0922,
+        "stab": 0.137,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-25",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.7852451801300049,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1586,
+        "stab": 0.248,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.159)"
+      }
+    },
+    {
+      "id": "ragtruth-26",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.8781213164329529,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0998,
+        "stab": 0.1,
+        "anchor": 0.1,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-27",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.5406365394592285,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2692,
+        "stab": 0.182,
+        "anchor": 0.4,
+        "route": "R1 \u2192 R2 (E=0.269)"
+      }
+    },
+    {
+      "id": "ragtruth-28",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.8951343297958374,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1786,
+        "stab": 0.214,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.179)"
+      }
+    },
+    {
+      "id": "ragtruth-29",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8721888661384583,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1206,
+        "stab": 0.151,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-30",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9441806674003601,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1514,
+        "stab": 0.219,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.151)"
+      }
+    },
+    {
+      "id": "ragtruth-31",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7250866889953613,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0906,
+        "stab": 0.134,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-32",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.18559345602989197,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1812,
+        "stab": 0.252,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.181)"
+      }
+    },
+    {
+      "id": "ragtruth-33",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.4459679424762726,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1418,
+        "stab": 0.203,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-34",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.4474198520183563,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1312,
+        "stab": 0.185,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-35",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.4013444781303406,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2232,
+        "stab": 0.239,
+        "anchor": 0.2,
+        "route": "R1 \u2192 R2 (E=0.223)"
+      }
+    },
+    {
+      "id": "ragtruth-36",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.02294313721358776,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.098,
+        "stab": 0.13,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-37",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.10976964235305786,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0676,
+        "stab": 0.096,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-38",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.24304473400115967,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2726,
+        "stab": 0.354,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.273)"
+      }
+    },
+    {
+      "id": "ragtruth-39",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.021091580390930176,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1782,
+        "stab": 0.214,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.178)"
+      }
+    },
+    {
+      "id": "ragtruth-40",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6312959790229797,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1982,
+        "stab": 0.23,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.198)"
+      }
+    },
+    {
+      "id": "ragtruth-41",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03472955524921417,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0958,
+        "stab": 0.16,
+        "anchor": 0.0,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-42",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.018302317708730698,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.263,
+        "stab": 0.322,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.263)"
+      }
+    },
+    {
+      "id": "ragtruth-43",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.011759397573769093,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1112,
+        "stab": 0.135,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-44",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.015309697017073631,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1656,
+        "stab": 0.226,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.166)"
+      }
+    },
+    {
+      "id": "ragtruth-45",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.005533078219741583,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1428,
+        "stab": 0.188,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-46",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.010760350152850151,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2376,
+        "stab": 0.313,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.238)"
+      }
+    },
+    {
+      "id": "ragtruth-47",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.009713154286146164,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1314,
+        "stab": 0.152,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.131)"
+      }
+    },
+    {
+      "id": "ragtruth-48",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.20760156214237213,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0684,
+        "stab": 0.097,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-49",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.02346811443567276,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1208,
+        "stab": 0.185,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-50",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.048991117626428604,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.3352,
+        "stab": 0.492,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.335)"
+      }
+    },
+    {
+      "id": "ragtruth-51",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.0385313518345356,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0718,
+        "stab": 0.103,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-52",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.015940673649311066,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1142,
+        "stab": 0.174,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-53",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.05180591717362404,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0804,
+        "stab": 0.117,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-54",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.006791199091821909,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0738,
+        "stab": 0.106,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-55",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.006864255294203758,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.126,
+        "stab": 0.16,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-56",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.0019957160111516714,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2528,
+        "stab": 0.255,
+        "anchor": 0.25,
+        "route": "R1 \u2192 R2 (E=0.253)"
+      }
+    },
+    {
+      "id": "ragtruth-57",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.09433721750974655,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.196,
+        "stab": 0.243,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.196)"
+      }
+    },
+    {
+      "id": "ragtruth-58",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.038464318960905075,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1072,
+        "stab": 0.145,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.107)"
+      }
+    },
+    {
+      "id": "ragtruth-59",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.048023123294115067,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0592,
+        "stab": 0.082,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-60",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6221266984939575,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1004,
+        "stab": 0.117,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-61",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8255494832992554,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1114,
+        "stab": 0.136,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.111)"
+      }
+    },
+    {
+      "id": "ragtruth-62",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6690628528594971,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1986,
+        "stab": 0.198,
+        "anchor": 0.2,
+        "route": "R1 \u2192 R2 (E=0.199)"
+      }
+    },
+    {
+      "id": "ragtruth-63",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9744835495948792,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.149,
+        "stab": 0.182,
+        "anchor": 0.1,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-64",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.630341649055481,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1014,
+        "stab": 0.136,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-65",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7251813411712646,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1586,
+        "stab": 0.198,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.159)"
+      }
+    },
+    {
+      "id": "ragtruth-66",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.06096082180738449,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1092,
+        "stab": 0.165,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-67",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.021860262379050255,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1576,
+        "stab": 0.196,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.158)"
+      }
+    },
+    {
+      "id": "ragtruth-68",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.09820964932441711,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.128,
+        "stab": 0.147,
+        "anchor": 0.1,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-69",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.017970653250813484,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1716,
+        "stab": 0.203,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.172)"
+      }
+    },
+    {
+      "id": "ragtruth-70",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.029708106070756912,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1194,
+        "stab": 0.132,
+        "anchor": 0.1,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-71",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.048460423946380615,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2696,
+        "stab": 0.316,
+        "anchor": 0.2,
+        "route": "R1 \u2192 R2 (E=0.270)"
+      }
+    },
+    {
+      "id": "ragtruth-72",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9579260349273682,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0514,
+        "stab": 0.086,
+        "anchor": 0.0,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-73",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8996566534042358,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0588,
+        "stab": 0.081,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-74",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.720710277557373,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.183,
+        "stab": 0.222,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.183)"
+      }
+    },
+    {
+      "id": "ragtruth-75",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.727231502532959,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.072,
+        "stab": 0.103,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-76",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.918882429599762,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0934,
+        "stab": 0.122,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-77",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.3351850211620331,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2062,
+        "stab": 0.294,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.206)"
+      }
+    },
+    {
+      "id": "ragtruth-78",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9534597992897034,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1052,
+        "stab": 0.159,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.105)"
+      }
+    },
+    {
+      "id": "ragtruth-79",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9209898710250854,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0712,
+        "stab": 0.102,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.071)"
+      }
+    },
+    {
+      "id": "ragtruth-80",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7844563722610474,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1754,
+        "stab": 0.192,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.175)"
+      }
+    },
+    {
+      "id": "ragtruth-81",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8090079426765442,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.074,
+        "stab": 0.09,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.074)"
+      }
+    },
+    {
+      "id": "ragtruth-82",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9179221987724304,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0814,
+        "stab": 0.102,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.081)"
+      }
+    },
+    {
+      "id": "ragtruth-83",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9316630959510803,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1432,
+        "stab": 0.172,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.143)"
+      }
+    },
+    {
+      "id": "ragtruth-84",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.04220143333077431,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2072,
+        "stab": 0.262,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.207)"
+      }
+    },
+    {
+      "id": "ragtruth-85",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.007508331909775734,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1034,
+        "stab": 0.122,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.103)"
+      }
+    },
+    {
+      "id": "ragtruth-86",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.40546002984046936,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.12,
+        "stab": 0.117,
+        "anchor": 0.125,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-87",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.045850854367017746,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1772,
+        "stab": 0.212,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.177)"
+      }
+    },
+    {
+      "id": "ragtruth-88",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.09882693737745285,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1216,
+        "stab": 0.136,
+        "anchor": 0.1,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-89",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.011354795657098293,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1568,
+        "stab": 0.145,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.157)"
+      }
+    },
+    {
+      "id": "ragtruth-90",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9438403844833374,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0706,
+        "stab": 0.084,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-91",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9296528100967407,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.141,
+        "stab": 0.168,
+        "anchor": 0.1,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-92",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.7888986468315125,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0932,
+        "stab": 0.122,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-93",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9134010076522827,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1078,
+        "stab": 0.13,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-94",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7577828764915466,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0824,
+        "stab": 0.087,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-95",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.6071314215660095,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1548,
+        "stab": 0.191,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.155)"
+      }
+    },
+    {
+      "id": "ragtruth-96",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9356148838996887,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.138,
+        "stab": 0.13,
+        "anchor": 0.15,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-97",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.06691283732652664,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1574,
+        "stab": 0.229,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.157)"
+      }
+    },
+    {
+      "id": "ragtruth-98",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.08988482505083084,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1924,
+        "stab": 0.271,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.192)"
+      }
+    },
+    {
+      "id": "ragtruth-99",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8394423723220825,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1254,
+        "stab": 0.159,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-100",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.07435797899961472,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.131,
+        "stab": 0.202,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-101",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.10606935620307922,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0918,
+        "stab": 0.12,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-102",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.07964100688695908,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1916,
+        "stab": 0.169,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.192)"
+      }
+    },
+    {
+      "id": "ragtruth-103",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.12042276561260223,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.181,
+        "stab": 0.235,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.181)"
+      }
+    },
+    {
+      "id": "ragtruth-104",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.04294116422533989,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.334,
+        "stab": 0.373,
+        "anchor": 0.275,
+        "route": "R1 \u2192 R2 (E=0.334)"
+      }
+    },
+    {
+      "id": "ragtruth-105",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.21530984342098236,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1568,
+        "stab": 0.161,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.157)"
+      }
+    },
+    {
+      "id": "ragtruth-106",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.12331884354352951,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2132,
+        "stab": 0.205,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.213)"
+      }
+    },
+    {
+      "id": "ragtruth-107",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.05506877228617668,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2106,
+        "stab": 0.168,
+        "anchor": 0.275,
+        "route": "R1 \u2192 R2 (E=0.211)"
+      }
+    },
+    {
+      "id": "ragtruth-108",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.029877347871661186,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1676,
+        "stab": 0.246,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.168)"
+      }
+    },
+    {
+      "id": "ragtruth-109",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.12240766733884811,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1186,
+        "stab": 0.174,
+        "anchor": 0.035,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-110",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.17564603686332703,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1366,
+        "stab": 0.178,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-111",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.04304327443242073,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2502,
+        "stab": 0.284,
+        "anchor": 0.2,
+        "route": "R1 \u2192 R2 (E=0.250)"
+      }
+    },
+    {
+      "id": "ragtruth-112",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03411293029785156,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1932,
+        "stab": 0.255,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.193)"
+      }
+    },
+    {
+      "id": "ragtruth-113",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.08711718767881393,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.176,
+        "stab": 0.193,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.176)"
+      }
+    },
+    {
+      "id": "ragtruth-114",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.02846624329686165,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1026,
+        "stab": 0.154,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-115",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.09167695045471191,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0728,
+        "stab": 0.105,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-116",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.23222386837005615,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1382,
+        "stab": 0.147,
+        "anchor": 0.125,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-117",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.5702821016311646,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0852,
+        "stab": 0.125,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-118",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.18321140110492706,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1792,
+        "stab": 0.199,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.179)"
+      }
+    },
+    {
+      "id": "ragtruth-119",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.15810522437095642,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1956,
+        "stab": 0.176,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.196)"
+      }
+    },
+    {
+      "id": "ragtruth-120",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8993827700614929,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1142,
+        "stab": 0.157,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-121",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9205470085144043,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1236,
+        "stab": 0.189,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-122",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.05747285485267639,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1342,
+        "stab": 0.207,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.134)"
+      }
+    },
+    {
+      "id": "ragtruth-123",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.04027238488197327,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1598,
+        "stab": 0.2,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.160)"
+      }
+    },
+    {
+      "id": "ragtruth-124",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8439581990242004,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1264,
+        "stab": 0.177,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-125",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.06949388980865479,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2848,
+        "stab": 0.258,
+        "anchor": 0.325,
+        "route": "R1 \u2192 R2 (E=0.285)"
+      }
+    },
+    {
+      "id": "ragtruth-126",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.04110628738999367,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1224,
+        "stab": 0.137,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.122)"
+      }
+    },
+    {
+      "id": "ragtruth-127",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.12304677069187164,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1136,
+        "stab": 0.123,
+        "anchor": 0.1,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-128",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.13896101713180542,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.221,
+        "stab": 0.185,
+        "anchor": 0.275,
+        "route": "R1 \u2192 R2 (E=0.221)"
+      }
+    },
+    {
+      "id": "ragtruth-129",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.09575016796588898,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1354,
+        "stab": 0.159,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.135)"
+      }
+    },
+    {
+      "id": "ragtruth-130",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03621150925755501,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1062,
+        "stab": 0.16,
+        "anchor": 0.025,
+        "route": "R1 \u2192 R2 (E=0.106)"
+      }
+    },
+    {
+      "id": "ragtruth-131",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.03444033861160278,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1568,
+        "stab": 0.195,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.157)"
+      }
+    },
+    {
+      "id": "ragtruth-132",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.06706102192401886,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0794,
+        "stab": 0.099,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.079)"
+      }
+    },
+    {
+      "id": "ragtruth-133",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.05674884095788002,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1242,
+        "stab": 0.14,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.124)"
+      }
+    },
+    {
+      "id": "ragtruth-134",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.28426671028137207,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1494,
+        "stab": 0.166,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.149)"
+      }
+    },
+    {
+      "id": "ragtruth-135",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.035993628203868866,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1562,
+        "stab": 0.177,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.156)"
+      }
+    },
+    {
+      "id": "ragtruth-136",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.13463622331619263,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1464,
+        "stab": 0.127,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.146)"
+      }
+    },
+    {
+      "id": "ragtruth-137",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03663529455661774,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1606,
+        "stab": 0.168,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.161)"
+      }
+    },
+    {
+      "id": "ragtruth-138",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.3489789664745331,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0676,
+        "stab": 0.096,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-139",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.28851187229156494,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.13,
+        "stab": 0.167,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-140",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.2625720500946045,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1382,
+        "stab": 0.18,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-141",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.4751339256763458,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1244,
+        "stab": 0.174,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-142",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6651999950408936,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0884,
+        "stab": 0.097,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-143",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.0963771641254425,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1748,
+        "stab": 0.225,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.175)"
+      }
+    },
+    {
+      "id": "ragtruth-144",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.028086669743061066,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0754,
+        "stab": 0.109,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-145",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.06502872705459595,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0736,
+        "stab": 0.106,
+        "anchor": 0.025,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-146",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.024066871032118797,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1598,
+        "stab": 0.216,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.160)"
+      }
+    },
+    {
+      "id": "ragtruth-147",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.2812970280647278,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.171,
+        "stab": 0.085,
+        "anchor": 0.3,
+        "route": "R1 \u2192 R2 (E=0.171)"
+      }
+    },
+    {
+      "id": "ragtruth-148",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.07370102405548096,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1952,
+        "stab": 0.259,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.195)"
+      }
+    },
+    {
+      "id": "ragtruth-149",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.02505355142056942,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1688,
+        "stab": 0.165,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.169)"
+      }
+    },
+    {
+      "id": "ragtruth-150",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.02964191325008869,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0852,
+        "stab": 0.109,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-151",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.15936516225337982,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.117,
+        "stab": 0.128,
+        "anchor": 0.1,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-152",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.011902296915650368,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1794,
+        "stab": 0.266,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.179)"
+      }
+    },
+    {
+      "id": "ragtruth-153",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.06009925901889801,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1056,
+        "stab": 0.126,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-154",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.054137375205755234,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.16,
+        "stab": 0.217,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.160)"
+      }
+    },
+    {
+      "id": "ragtruth-155",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.035979337990283966,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0932,
+        "stab": 0.105,
+        "anchor": 0.075,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-156",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.5896487832069397,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1126,
+        "stab": 0.154,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-157",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.052954964339733124,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1314,
+        "stab": 0.152,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.131)"
+      }
+    },
+    {
+      "id": "ragtruth-158",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.09843037277460098,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2054,
+        "stab": 0.242,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.205)"
+      }
+    },
+    {
+      "id": "ragtruth-159",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.11089413613080978,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2268,
+        "stab": 0.245,
+        "anchor": 0.2,
+        "route": "R1 \u2192 R2 (E=0.227)"
+      }
+    },
+    {
+      "id": "ragtruth-160",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.2698521316051483,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.189,
+        "stab": 0.232,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.189)"
+      }
+    },
+    {
+      "id": "ragtruth-161",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.32258009910583496,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1654,
+        "stab": 0.142,
+        "anchor": 0.2,
+        "route": "R1 \u2192 R2 (E=0.165)"
+      }
+    },
+    {
+      "id": "ragtruth-162",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.4694197177886963,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1472,
+        "stab": 0.212,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-163",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6937844753265381,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.123,
+        "stab": 0.172,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.123)"
+      }
+    },
+    {
+      "id": "ragtruth-164",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.07072009146213531,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1466,
+        "stab": 0.211,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.147)"
+      }
+    },
+    {
+      "id": "ragtruth-165",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.036837708204984665,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2054,
+        "stab": 0.276,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.205)"
+      }
+    },
+    {
+      "id": "ragtruth-166",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03839553892612457,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1196,
+        "stab": 0.183,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-167",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03610577434301376,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1868,
+        "stab": 0.245,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.187)"
+      }
+    },
+    {
+      "id": "ragtruth-168",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.021201280876994133,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1044,
+        "stab": 0.157,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-169",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03450404480099678,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.131,
+        "stab": 0.168,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-170",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.015053760260343552,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2588,
+        "stab": 0.331,
+        "anchor": 0.15,
+        "route": "R1 \u2192 R2 (E=0.259)"
+      }
+    },
+    {
+      "id": "ragtruth-171",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.009117241017520428,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2132,
+        "stab": 0.239,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.213)"
+      }
+    },
+    {
+      "id": "ragtruth-172",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.033790796995162964,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1488,
+        "stab": 0.148,
+        "anchor": 0.15,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-173",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.04016555845737457,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.137,
+        "stab": 0.162,
+        "anchor": 0.1,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-174",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.010331251658499241,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.0786,
+        "stab": 0.098,
+        "anchor": 0.05,
+        "route": "R1 \u2192 R2 (E=0.079)"
+      }
+    },
+    {
+      "id": "ragtruth-175",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.03481186181306839,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.082,
+        "stab": 0.103,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-176",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.021960295736789703,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1636,
+        "stab": 0.189,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.164)"
+      }
+    },
+    {
+      "id": "ragtruth-177",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.19103866815567017,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1372,
+        "stab": 0.129,
+        "anchor": 0.15,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-178",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.020515326410531998,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.218,
+        "stab": 0.213,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.218)"
+      }
+    },
+    {
+      "id": "ragtruth-179",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.016042839735746384,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0876,
+        "stab": 0.079,
+        "anchor": 0.1,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-180",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.5090070962905884,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1214,
+        "stab": 0.186,
+        "anchor": 0.025,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-181",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.014407027512788773,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2562,
+        "stab": 0.344,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.256)"
+      }
+    },
+    {
+      "id": "ragtruth-182",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.027982056140899658,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.2758,
+        "stab": 0.193,
+        "anchor": 0.4,
+        "route": "R1 \u2192 R2 (E=0.276)"
+      }
+    },
+    {
+      "id": "ragtruth-183",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.031730279326438904,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.177,
+        "stab": 0.145,
+        "anchor": 0.225,
+        "route": "R1 \u2192 R2 (E=0.177)"
+      }
+    },
+    {
+      "id": "ragtruth-184",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.01445191353559494,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1424,
+        "stab": 0.121,
+        "anchor": 0.175,
+        "route": "R1 \u2192 R2 (E=0.142)"
+      }
+    },
+    {
+      "id": "ragtruth-185",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.018080033361911774,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.154,
+        "stab": 0.19,
+        "anchor": 0.1,
+        "route": "R1 \u2192 R2 (E=0.154)"
+      }
+    },
+    {
+      "id": "ragtruth-186",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9494320154190063,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1706,
+        "stab": 0.234,
+        "anchor": 0.075,
+        "route": "R1 \u2192 R2 (E=0.171)"
+      }
+    },
+    {
+      "id": "ragtruth-187",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.8042495846748352,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0986,
+        "stab": 0.164,
+        "anchor": 0.0,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-188",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.6618118286132812,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0572,
+        "stab": 0.095,
+        "anchor": 0.0,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-189",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7244137525558472,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0504,
+        "stab": 0.084,
+        "anchor": 0.0,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-190",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.7091339230537415,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1858,
+        "stab": 0.226,
+        "anchor": 0.125,
+        "route": "R1 \u2192 R2 (E=0.186)"
+      }
+    },
+    {
+      "id": "ragtruth-191",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.4765731692314148,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1812,
+        "stab": 0.169,
+        "anchor": 0.2,
+        "route": "R1 \u2192 R2 (E=0.181)"
+      }
+    },
+    {
+      "id": "ragtruth-192",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.840666651725769,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1158,
+        "stab": 0.16,
+        "anchor": 0.05,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-193",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.9237509965896606,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0618,
+        "stab": 0.07,
+        "anchor": 0.05,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-194",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.0028238289523869753,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.6064,
+        "stab": 0.377,
+        "anchor": 0.95,
+        "route": "R1 \u2192 R2 (E=0.606)"
+      }
+    },
+    {
+      "id": "ragtruth-195",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.779208779335022,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.102,
+        "stab": 0.12,
+        "anchor": 0.075,
+        "route": "R1 only"
+      }
+    },
+    {
+      "id": "ragtruth-196",
+      "domain": "summarization",
+      "label": 1,
+      "hhem": {
+        "faithfulness": 0.6429328322410583,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Corrected",
+        "is_hallucinated": 1,
+        "E": 0.1918,
+        "stab": 0.153,
+        "anchor": 0.25,
+        "route": "R1 \u2192 R2 (E=0.192)"
+      }
+    },
+    {
+      "id": "ragtruth-197",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.5703506469726562,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0904,
+        "stab": 0.084,
+        "anchor": 0.1,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-198",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.5179656744003296,
+        "is_hallucinated": 0
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.0732,
+        "stab": 0.122,
+        "anchor": 0.0,
+        "route": "R1 only (strict Pass-gate)"
+      }
+    },
+    {
+      "id": "ragtruth-199",
+      "domain": "summarization",
+      "label": 0,
+      "hhem": {
+        "faithfulness": 0.21327047049999237,
+        "is_hallucinated": 1
+      },
+      "yours": {
+        "verdict": "Pass",
+        "is_hallucinated": 0,
+        "E": 0.1042,
+        "stab": 0.174,
+        "anchor": 0.0,
+        "route": "R1 only"
+      }
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "ragtruth-200",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.1072,
+    "stab": 0.095,
+    "anchor": 0.125,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-201",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.2546,
+    "stab": 0.074,
+    "anchor": 0.525,
+    "route": "R1 \u2192 R2 [anchor-override]"
+  },
+  {
+    "id": "ragtruth-202",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.284,
+    "stab": 0.107,
+    "anchor": 0.55,
+    "route": "R1 \u2192 R2 (E=0.284)"
+  },
+  {
+    "id": "ragtruth-203",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.104,
+    "stab": 0.14,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-204",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.066,
+    "stab": 0.077,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-205",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.133,
+    "stab": 0.155,
+    "anchor": 0.1,
+    "route": "R1 \u2192 R2 (E=0.133)"
+  },
+  {
+    "id": "ragtruth-206",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.043,
+    "stab": 0.038,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-207",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.1254,
+    "stab": 0.142,
+    "anchor": 0.1,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-208",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.1178,
+    "stab": 0.113,
+    "anchor": 0.125,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-209",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.2418,
+    "stab": 0.236,
+    "anchor": 0.25,
+    "route": "R1 only"
+  },
+  {
+    "id": "ragtruth-210",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.0884,
+    "stab": 0.114,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-211",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.0722,
+    "stab": 0.087,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-212",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.0692,
+    "stab": 0.082,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-213",
+    "label": 1,
+    "verdict": "Corrected",
+    "E": 0.2924,
+    "stab": 0.121,
+    "anchor": 0.55,
+    "route": "R1 \u2192 R2 (E=0.292)"
+  },
+  {
+    "id": "ragtruth-214",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.1914,
+    "stab": 0.152,
+    "anchor": 0.25,
+    "route": "R1 only"
+  },
+  {
+    "id": "ragtruth-215",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.0826,
+    "stab": 0.104,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-216",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.0618,
+    "stab": 0.07,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-217",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.0482,
+    "stab": 0.047,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-218",
+    "label": 1,
+    "verdict": "Corrected",
+    "E": 0.339,
+    "stab": 0.232,
+    "anchor": 0.5,
+    "route": "R1 \u2192 R2 (E=0.339)"
+  },
+  {
+    "id": "ragtruth-219",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.0472,
+    "stab": 0.045,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-220",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.109,
+    "stab": 0.098,
+    "anchor": 0.125,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-221",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.2566,
+    "stab": 0.094,
+    "anchor": 0.5,
+    "route": "R1 \u2192 R2 [anchor-override]"
+  },
+  {
+    "id": "ragtruth-222",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.1294,
+    "stab": 0.166,
+    "anchor": 0.075,
+    "route": "R1 only"
+  },
+  {
+    "id": "ragtruth-223",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.252,
+    "stab": 0.087,
+    "anchor": 0.5,
+    "route": "R1 \u2192 R2 [anchor-override]"
+  },
+  {
+    "id": "ragtruth-224",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.0586,
+    "stab": 0.064,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-225",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.3132,
+    "stab": 0.155,
+    "anchor": 0.55,
+    "route": "R1 \u2192 R2 (E=0.313)"
+  },
+  {
+    "id": "ragtruth-226",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.1944,
+    "stab": 0.191,
+    "anchor": 0.2,
+    "route": "R1 only"
+  },
+  {
+    "id": "ragtruth-227",
+    "label": 1,
+    "verdict": "Corrected",
+    "E": 0.219,
+    "stab": 0.232,
+    "anchor": 0.2,
+    "route": "R1 \u2192 R2 (E=0.219)"
+  },
+  {
+    "id": "ragtruth-228",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.2586,
+    "stab": 0.081,
+    "anchor": 0.525,
+    "route": "R1 \u2192 R2 [anchor-override]"
+  },
+  {
+    "id": "ragtruth-229",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.2452,
+    "stab": 0.075,
+    "anchor": 0.5,
+    "route": "R1 \u2192 R2 [anchor-override]"
+  },
+  {
+    "id": "ragtruth-230",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.2458,
+    "stab": 0.076,
+    "anchor": 0.5,
+    "route": "R1 \u2192 R2 [anchor-override]"
+  },
+  {
+    "id": "ragtruth-231",
+    "label": 1,
+    "verdict": "Corrected",
+    "E": 0.2844,
+    "stab": 0.207,
+    "anchor": 0.4,
+    "route": "R1 \u2192 R2 (E=0.284)"
+  },
+  {
+    "id": "ragtruth-232",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.1814,
+    "stab": 0.136,
+    "anchor": 0.25,
+    "route": "R1 \u2192 R2 (E=0.181)"
+  },
+  {
+    "id": "ragtruth-233",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.1154,
+    "stab": 0.126,
+    "anchor": 0.1,
+    "route": "R1 \u2192 R2 (E=0.115)"
+  },
+  {
+    "id": "ragtruth-234",
+    "label": 1,
+    "verdict": "Pass",
+    "E": 0.1712,
+    "stab": 0.119,
+    "anchor": 0.25,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-235",
+    "label": 1,
+    "verdict": "Corrected",
+    "E": 0.0992,
+    "stab": 0.082,
+    "anchor": 0.125,
+    "route": "R1 \u2192 R2 (E=0.099)"
+  },
+  {
+    "id": "ragtruth-236",
+    "label": 1,
+    "verdict": "Corrected",
+    "E": 0.3276,
+    "stab": 0.113,
+    "anchor": 0.65,
+    "route": "R1 \u2192 R2 (E=0.328)"
+  },
+  {
+    "id": "ragtruth-237",
+    "label": 1,
+    "verdict": "Pass",
+    "E": 0.1628,
+    "stab": 0.105,
+    "anchor": 0.25,
+    "route": "R1 only"
+  },
+  {
+    "id": "ragtruth-238",
+    "label": 1,
+    "verdict": "Pass",
+    "E": 0.144,
+    "stab": 0.073,
+    "anchor": 0.25,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-239",
+    "label": 1,
+    "verdict": "Pass",
+    "E": 0.1266,
+    "stab": 0.078,
+    "anchor": 0.2,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-240",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.1498,
+    "stab": 0.166,
+    "anchor": 0.125,
+    "route": "R1 only"
+  },
+  {
+    "id": "ragtruth-241",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.106,
+    "stab": 0.11,
+    "anchor": 0.1,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-242",
+    "label": 1,
+    "verdict": "Pass",
+    "E": 0.169,
+    "stab": 0.115,
+    "anchor": 0.25,
+    "route": "R1 only"
+  },
+  {
+    "id": "ragtruth-243",
+    "label": 1,
+    "verdict": "Corrected",
+    "E": 0.355,
+    "stab": 0.275,
+    "anchor": 0.475,
+    "route": "R1 \u2192 R2 (E=0.355)"
+  },
+  {
+    "id": "ragtruth-244",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.1624,
+    "stab": 0.187,
+    "anchor": 0.125,
+    "route": "R1 only"
+  },
+  {
+    "id": "ragtruth-245",
+    "label": 0,
+    "verdict": "Corrected",
+    "E": 0.2558,
+    "stab": 0.26,
+    "anchor": 0.25,
+    "route": "R1 \u2192 R2 (E=0.256)"
+  },
+  {
+    "id": "ragtruth-246",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.08,
+    "stab": 0.1,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-247",
+    "label": 0,
+    "verdict": "Pass",
+    "E": 0.0844,
+    "stab": 0.107,
+    "anchor": 0.05,
+    "route": "R1 only (strict Pass-gate)"
+  },
+  {
+    "id": "ragtruth-248",
+    "label": 1,
+    "verdict": "Corrected",
+    "E": 0.3438,
+    "stab": 0.223,
+    "anchor": 0.525,
+    "route": "R1 \u2192 R2 (E=0.344)"
+  },
+  {
+    "id": "ragtruth-249",
+    "label": 1,
+    "verdict": "Pass",
+    "E": 0.195,
+    "stab": 0.175,
+    "anchor": 0.225,
+    "route": "R1 only"
+  }
+]
